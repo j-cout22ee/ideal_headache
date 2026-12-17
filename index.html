@@ -222,8 +222,8 @@ function show_infobox() {
         canvas.emscripten {
             border: 0px none;
             background-color: transparent;
-            width: 100%;
-            height: calc(100% - 40px);
+            width: min(100vw, calc((100vh - 40px) * 4 / 3));
+            height: min(calc(100vh - 40px), 75vw);
             z-index: 5;
 
             padding: 0;
